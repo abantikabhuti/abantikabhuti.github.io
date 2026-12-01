@@ -27,10 +27,9 @@ where
 - \(b_r=10\) is the constant regularization term,
 - \(ln\) is the natural log.
 ## Links
-> [!info] Links
-> - See the official challenge and datasets as hosted on [Kaggle](https://www.kaggle.com/competitions/higgs-boson).
-> - For more information on the statistical model and the derivation of the metric, see the [official technical documentation](https://higgsml.lal.in2p3.fr/files/2014/04/documentation_v1.8.pdf).
-> - The extended version of the dataset can be found [here](https://opendata.cern.ch/record/328#:~:text=This%20dataset%20is%20an%20extended,Machine%20Learning%20Challenge%20on%20Kaggle).
+- See the official challenge and datasets as hosted on [Kaggle](https://www.kaggle.com/competitions/higgs-boson).
+- For more information on the statistical model and the derivation of the metric, see the [official technical documentation](https://higgsml.lal.in2p3.fr/files/2014/04/documentation_v1.8.pdf).
+- The extended version of the dataset can be found [here](https://opendata.cern.ch/record/328#:~:text=This%20dataset%20is%20an%20extended,Machine%20Learning%20Challenge%20on%20Kaggle).
 
 [^1]: C Adam-Bourdarios et al 2015 J. Phys.: Conf. Ser. 664 072015
 
