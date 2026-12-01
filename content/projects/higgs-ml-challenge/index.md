@@ -9,8 +9,11 @@ showTableOfContents : true
 ---
 **This article is being updated.**
 {{< katex >}}
-> [!info] Project repository
-> See the [Github repo](https://github.com/abantikabhuti/higgs-ml-challenge) for a detailed overview of my project.
+
+{{< alert "circle-info" >}}
+See the [Github repo](https://github.com/abantikabhuti/higgs-ml-challenge) for a detailed overview of this project.
+{{< /alert >}}
+
 ## Introduction
 The Higgs Machine Learning Challenge was an open data analysis competition that took place between May and September 2014. Samples of simulated data from the ATLAS Experiment at the LHC corresponding to signal events with Higgs bosons decaying to \(\tau^+\tau^-\) together with background events were made available to the public through the website of the data science organization **Kaggle**. Participants attempted to identify the search region in a space of 30 kinematic variables that would maximize the expected discovery significance of the signal process.[^1]
 ## Evaluation
